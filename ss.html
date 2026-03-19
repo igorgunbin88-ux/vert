@@ -4,19 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Duffel · Sell flights without the complexity</title>
-    <!-- Font (clean modern) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
-    <!-- Fontawesome for small icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- Compiled SCSS (link to compiled CSS) -->
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
     <div class="container">
-
-        <!-- navigation -->
         <nav class="navbar">
             <div class="navbar__logo">Duffel</div>
             <div class="navbar__links">
@@ -31,8 +26,6 @@
                 <a href="#" class="btn btn--outline">Sign up</a>
             </div>
         </nav>
-
-        <!-- hero -->
         <section class="hero">
             <div class="hero__content">
                 <h1 class="hero__title">Sell flights. <span class="hero__subtitle">Without the complexity.</span></h1>
@@ -52,18 +45,14 @@
                 </div>
             </div>
         </section>
-
-        <!-- cookie banner -->
         <div class="cookie-banner">
             <span class="cookie-banner__text">We use cookies to improve your experience and for marketing. See our cookie policy.</span>
             <div class="cookie-banner__actions">
-                <button class="btn btn--cookie btn--cookie-allow" onclick="alert('Cookies allowed (demo)')">Allow all</button>
-                <button class="btn btn--cookie" onclick="alert('Cookies rejected (demo)')">Reject all</button>
-                <button class="cookie-banner__link" onclick="alert('Manage cookies (demo)')">Manage cookies</button>
+                <button class="btn btn--cookie btn--cookie-allow">Allow all</button>
+                <button class="btn btn--cookie">Reject all</button>
+                <button class="cookie-banner__link">Manage cookies</button>
             </div>
         </div>
-
-        <!-- airlines strip -->
         <div class="airlines-strip">
             <span class="airlines-strip__text">Connect to 300+ airlines for LCC, NDC, and GDS content</span>
             <div class="airlines-strip__logos">
@@ -75,8 +64,6 @@
                 <span class="airlines-strip__logo">AIRWAYS</span>
             </div>
         </div>
-
-        <!-- future block -->
         <section class="future-section">
             <div class="future-section__content">
                 <h2 class="future-section__title">We're building the future of travel</h2>
@@ -98,8 +85,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- solutions two cards -->
         <section class="solutions-grid">
             <div class="solution-card">
                 <span class="solution-card__pill" onclick="alert('New to selling flights (demo)')">✨ New to selling flights →</span>
@@ -112,8 +97,6 @@
                 <p class="solution-card__text">With access to global NDC and LCC content, you can offer the best fares and booking experience using your accreditation or ours.</p>
             </div>
         </section>
-
-        <!-- suite of apis -->
         <section class="api-suite">
             <h2 class="api-suite__title">SUITE OF APIS <br> Build the best flights experience for your customers</h2>
             <div class="api-suite__grid">
@@ -121,7 +104,7 @@
                     <h4 class="api-card__title">Flights API</h4>
                     <p class="api-card__text">Build an intuitive flight search, offer loyalty perks, add seats and bags, manage orders.</p>
                     <div class="api-card__action">
-                        <a href="#" class="pill-link" onclick="alert('Learn more about flights (demo)'); return false;">Learn more about flights →</a>
+                        <a href="#" class="pill-link">Learn more about flights →</a>
                     </div>
                     <div class="api-card__search-preview">
                         <div class="api-card__search-col">
@@ -142,18 +125,16 @@
                 <div class="api-card">
                     <h4 class="api-card__title">ORDER MANAGEMENT</h4>
                     <div class="api-card__alert">⚠️ One or more flights in this booking have changed. 13:50-19:25 Direct</div>
-                    <p class="api-card__managed-link"><a href="#" onclick="alert('Managed content (demo)'); return false;">Managed content<br>Access content from global airlines using our accreditation →</a></p>
+                    <p class="api-card__managed-link"><a href="#">Managed content<br>Access content from global airlines using our accreditation →</a></p>
                 </div>
             </div>
         </section>
-
-        <!-- developer friendly -->
         <section class="dev-section">
             <div class="dev-section__content">
                 <h3 class="dev-section__title">EASY-TO-USE API <br> Designed for developers</h3>
                 <p class="dev-section__text">Comprehensive docs, user guides, client libraries in Node.js, Python and Ruby, and prebuilt components. We designed a great user experience to make it easier for you.</p>
-                <a href="#" class="dev-section__link" onclick="alert('Explore documentation (demo)'); return false;">Explore documentation →</a>
-                <p class="dev-section__secondary-link"><a href="#" onclick="alert('Client Libraries (demo)'); return false;">Client Libraries and SDK →</a></p>
+                <a href="#" class="dev-section__link">Explore documentation →</a>
+                <p class="dev-section__secondary-link"><a href="#">Client Libraries and SDK →</a></p>
             </div>
             <div class="dev-section__code-block">
                 <span class="dev-section__code-line" style="color:#b3c7ff;">import { Duffel } from '@duffel/api'</span><br>
@@ -170,8 +151,6 @@
                 <span class="dev-section__code-line">}})</span>
             </div>
         </section>
-
-        <!-- success stories -->
         <section class="testimonials">
             <h2 class="testimonials__title">GET INSPIRED <br> Become a success story</h2>
             <div class="testimonials__grid">
@@ -192,8 +171,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- newsletter -->
         <div class="newsletter">
             <p class="newsletter__text">Stay in the know with quarterly Duffel updates and industry trends.</p>
             <div class="newsletter__form">
@@ -202,17 +179,15 @@
             </div>
         </div>
         <div class="newsletter__disclaimer">By subscribing, I agree to receive communications by Duffel.</div>
-
-        <!-- footer -->
         <footer class="footer">
             <div class="footer__grid">
                 <div class="footer__col">
                     <p class="footer__col-title">Product</p>
                     <ul class="footer__list">
-                        <li onclick="alert('Flights API (demo)')">Flights API</li>
-                        <li onclick="alert('Payments API (demo)')">Payments API</li>
-                        <li onclick="alert('Airlines (demo)')">Airlines</li>
-                        <li onclick="alert('Pricing (demo)')">Pricing</li>
+                        <li>Flights API</li>
+                        <li>Payments API</li>
+                        <li>Airlines</li>
+                        <li>Pricing</li>
                     </ul>
                 </div>
                 <div class="footer__col">
