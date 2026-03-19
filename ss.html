@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duffel · Sell flights without the complexity</title>
+    <!-- Font (clean modern) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Fontawesome for small icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Compiled SCSS (link to compiled CSS) -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- navigation -->
+        <nav class="navbar">
+            <div class="navbar__logo">Duffel</div>
+            <div class="navbar__links">
+                <a href="#" class="navbar__link">Product</a>
+                <a href="#" class="navbar__link">Resources</a>
+                <a href="#" class="navbar__link">Developers</a>
+                <a href="#" class="navbar__link">Pricing</a>
+                <a href="#" class="navbar__link">Company</a>
+            </div>
+            <div class="navbar__right">
+                <a href="#" class="navbar__link">Log in</a>
+                <a href="#" class="btn btn--outline">Sign up</a>
+            </div>
+        </nav>
+
+        <!-- hero -->
+        <section class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">Sell flights. <span class="hero__subtitle">Without the complexity.</span></h1>
+                <p class="hero__description">Any business – from travel startups to financial enterprises – can build with Duffel to search and book flights, add cancellations, charge customers, and manage orders.</p>
+                <div class="hero__actions">
+                    <a href="#" class="btn btn--primary">Sign up</a>
+                    <a href="#" class="btn btn--secondary">Contact us</a>
+                </div>
+            </div>
+            <div class="hero__card">
+                <div class="update-card">
+                    <div class="update-card__header">Update your booking</div>
+                    <div class="update-card__badge"><i class="fa-regular fa-bell"></i> Accept the new flight changes</div>
+                    <div class="update-card__airline"><i class="fa-solid fa-plane-up"></i> UNITED <span class="update-card__airline-code">TMS CANADIAN</span></div>
+                    <div class="update-card__route">SFO → LHR</div>
+                    <div class="update-card__route-detail">San Francisco → London</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- cookie banner -->
+        <div class="cookie-banner">
+            <span class="cookie-banner__text">We use cookies to improve your experience and for marketing. See our cookie policy.</span>
+            <div class="cookie-banner__actions">
+                <button class="btn btn--cookie btn--cookie-allow" onclick="alert('Cookies allowed (demo)')">Allow all</button>
+                <button class="btn btn--cookie" onclick="alert('Cookies rejected (demo)')">Reject all</button>
+                <button class="cookie-banner__link" onclick="alert('Manage cookies (demo)')">Manage cookies</button>
+            </div>
+        </div>
+
+        <!-- airlines strip -->
+        <div class="airlines-strip">
+            <span class="airlines-strip__text">Connect to 300+ airlines for LCC, NDC, and GDS content</span>
+            <div class="airlines-strip__logos">
+                <span class="airlines-strip__logo">American Airlines</span>
+                <span class="airlines-strip__logo airlines-strip__logo--united">UNITED</span>
+                <span class="airlines-strip__logo">Alaska</span>
+                <span class="airlines-strip__logo">JetBlue</span>
+                <span class="airlines-strip__logo">Spirit</span>
+                <span class="airlines-strip__logo">AIRWAYS</span>
+            </div>
+        </div>
+
+        <!-- future block -->
+        <section class="future-section">
+            <div class="future-section__content">
+                <h2 class="future-section__title">We're building the future of travel</h2>
+                <p class="future-section__text">Regulatory requirements, long processes, outdated software, and endless suppliers still create a lot of complexity in the industry today. Our mission is to make travel effortless.</p>
+                <ul class="feature-list">
+                    <li class="feature-list__item"><i class="fa-regular fa-circle-check"></i> No need for accreditation</li>
+                    <li class="feature-list__item"><i class="fa-regular fa-circle-check"></i> Easy-to-use APIs</li>
+                    <li class="feature-list__item"><i class="fa-regular fa-circle-check"></i> Instant access to airlines</li>
+                </ul>
+            </div>
+            <div class="solutions-badge">
+                <p class="solutions-badge__title">SOLUTIONS</p>
+                <div class="solutions-badge__item"><span>Airline integration</span> <span>✅ ACTIVATED</span></div>
+                <div class="solutions-badge__item"><span>Regulatory requirements</span> <span>✅ ACTIVATED</span></div>
+                <div class="solutions-badge__item"><span>124+ Local regulations</span> <span>✅ ACTIVATED</span></div>
+                <div class="solutions-badge__flight-card">
+                    <div class="solutions-badge__flight-info"><strong>Tuesday 31st May</strong> 13:50 - 19:25 Direct</div>
+                    <div class="solutions-badge__bag-info"><span>🧳 Carry-on bag Included</span> <span>🧳 Checked Bag Included</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- solutions two cards -->
+        <section class="solutions-grid">
+            <div class="solution-card">
+                <span class="solution-card__pill" onclick="alert('New to selling flights (demo)')">✨ New to selling flights →</span>
+                <h3 class="solution-card__title">Start selling flights easily.</h3>
+                <p class="solution-card__text">With an integrated payments solution, accreditation covered, and no setup fees, you can connect to the world's best airlines today.</p>
+            </div>
+            <div class="solution-card">
+                <span class="solution-card__pill" onclick="alert('Already selling flights (demo)')">🚀 Already selling flights →</span>
+                <h3 class="solution-card__title">Scale your flights platform quickly.</h3>
+                <p class="solution-card__text">With access to global NDC and LCC content, you can offer the best fares and booking experience using your accreditation or ours.</p>
+            </div>
+        </section>
+
+        <!-- suite of apis -->
+        <section class="api-suite">
+            <h2 class="api-suite__title">SUITE OF APIS <br> Build the best flights experience for your customers</h2>
+            <div class="api-suite__grid">
+                <div class="api-card api-card--large">
+                    <h4 class="api-card__title">Flights API</h4>
+                    <p class="api-card__text">Build an intuitive flight search, offer loyalty perks, add seats and bags, manage orders.</p>
+                    <div class="api-card__action">
+                        <a href="#" class="pill-link" onclick="alert('Learn more about flights (demo)'); return false;">Learn more about flights →</a>
+                    </div>
+                    <div class="api-card__search-preview">
+                        <div class="api-card__search-col">
+                            <span class="pill">SEARCH</span>
+                            <div class="api-card__search-text">One way · Return · Multi-city <br> Origin NYC · Destination ATL</div>
+                        </div>
+                        <div class="api-card__search-col">
+                            <span class="pill">BOOK</span>
+                            <div class="api-card__search-text">LHR→JFK 7h45m <br> Hold space 3d</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="api-card">
+                    <h4 class="api-card__title">ANCILLARIES</h4>
+                    <div class="api-card__row">Carry-on bag <br> Included</div>
+                    <div class="api-card__row">Checked bag up to 23kg <br> <strong>$40</strong></div>
+                </div>
+                <div class="api-card">
+                    <h4 class="api-card__title">ORDER MANAGEMENT</h4>
+                    <div class="api-card__alert">⚠️ One or more flights in this booking have changed. 13:50-19:25 Direct</div>
+                    <p class="api-card__managed-link"><a href="#" onclick="alert('Managed content (demo)'); return false;">Managed content<br>Access content from global airlines using our accreditation →</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- developer friendly -->
+        <section class="dev-section">
+            <div class="dev-section__content">
+                <h3 class="dev-section__title">EASY-TO-USE API <br> Designed for developers</h3>
+                <p class="dev-section__text">Comprehensive docs, user guides, client libraries in Node.js, Python and Ruby, and prebuilt components. We designed a great user experience to make it easier for you.</p>
+                <a href="#" class="dev-section__link" onclick="alert('Explore documentation (demo)'); return false;">Explore documentation →</a>
+                <p class="dev-section__secondary-link"><a href="#" onclick="alert('Client Libraries (demo)'); return false;">Client Libraries and SDK →</a></p>
+            </div>
+            <div class="dev-section__code-block">
+                <span class="dev-section__code-line" style="color:#b3c7ff;">import { Duffel } from '@duffel/api'</span><br>
+                <span class="dev-section__code-line" style="color:#f5e56b;">const duffel = new Duffel({</span><br>
+                <span class="dev-section__code-line">  token: YOUR_ACCESS_TOKEN</span><br>
+                <span class="dev-section__code-line" style="color:#f5e56b;">})</span><br>
+                <br>
+                <span class="dev-section__code-line">duffel.offerRequests.create({</span><br>
+                <span class="dev-section__code-line">  slices: [</span><br>
+                <span class="dev-section__code-line">    {{ origin: "SFO", destination: "LON", departure_date: "2023-06-26" }}</span><br>
+                <span class="dev-section__code-line">  ],</span><br>
+                <span class="dev-section__code-line">  passengers: [{{ type: "adult" }}],</span><br>
+                <span class="dev-section__code-line">  cabin_class: "business"</span><br>
+                <span class="dev-section__code-line">}})</span>
+            </div>
+        </section>
+
+        <!-- success stories -->
+        <section class="testimonials">
+            <h2 class="testimonials__title">GET INSPIRED <br> Become a success story</h2>
+            <div class="testimonials__grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-card__brand">PELIKIN</div>
+                    <p class="testimonial-card__text">Not only does Duffel remove these barriers, but its self-service platform is also incredibly intuitive.</p>
+                    <a href="#" class="testimonial-card__link" onclick="alert('Read more Pelikin (demo)'); return false;">Read more →</a>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__brand">ulysse</div>
+                    <p class="testimonial-card__text">We're investing massively in our supply to build, with airlines and partners such as Duffel, the future of the airline industry.</p>
+                    <a href="#" class="testimonial-card__link" onclick="alert('Read more Ulysse (demo)'); return false;">Read more →</a>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__brand">BIZAWAY</div>
+                    <p class="testimonial-card__text">The integration of Duffel's API to our multi-vendor technology allows us to take advantage of the new intelligent distribution channel.</p>
+                    <a href="#" class="testimonial-card__link" onclick="alert('Read more Bizaway (demo)'); return false;">Read more →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- newsletter -->
+        <div class="newsletter">
+            <p class="newsletter__text">Stay in the know with quarterly Duffel updates and industry trends.</p>
+            <div class="newsletter__form">
+                <input type="email" class="newsletter__input" placeholder="Your email" value="">
+                <button class="btn btn--primary" onclick="alert('Subscribed (demo) - thank you!')">Subscribe</button>
+            </div>
+        </div>
+        <div class="newsletter__disclaimer">By subscribing, I agree to receive communications by Duffel.</div>
+
+        <!-- footer -->
+        <footer class="footer">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <p class="footer__col-title">Product</p>
+                    <ul class="footer__list">
+                        <li onclick="alert('Flights API (demo)')">Flights API</li>
+                        <li onclick="alert('Payments API (demo)')">Payments API</li>
+                        <li onclick="alert('Airlines (demo)')">Airlines</li>
+                        <li onclick="alert('Pricing (demo)')">Pricing</li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <p class="footer__col-title">Developers</p>
+                    <ul class="footer__list">
+                        <li onclick="alert('Documentation (demo)')">Documentation</li>
+                        <li onclick="alert('API Reference (demo)')">API Reference</li>
+                        <li onclick="alert('Changelog (demo)')">Changelog</li>
+                        <li onclick="alert('Status (demo)')">Status</li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <p class="footer__col-title">Company</p>
+                    <ul class="footer__list">
+                        <li onclick="alert('About Us (demo)')">About Us</li>
+                        <li onclick="alert('Careers (demo)')">Careers</li>
+                        <li onclick="alert('Contact us (demo)')">Contact us</li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <p class="footer__col-title">Solutions</p>
+                    <ul class="footer__list">
+                        <li onclick="alert('Already selling flights (demo)')">Already selling flights</li>
+                        <li onclick="alert('New to selling flights (demo)')">New to selling flights</li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <p class="footer__col-title">Learn</p>
+                    <ul class="footer__list">
+                        <li onclick="alert('Blog (demo)')">Blog</li>
+                        <li onclick="alert('NDC guide (demo)')">NDC guide</li>
+                        <li onclick="alert('Start a travel business (demo)')">Start a travel business</li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <p class="footer__col-title">Support</p>
+                    <ul class="footer__list">
+                        <li onclick="alert('Help centre (demo)')">Help centre</li>
+                        <li onclick="alert('Contact us (demo)')">Contact us</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span class="footer__copyright">© Duffel Technology Ltd. 2023. Registered in England and Wales (no. 11188295) at Duffel Technology Limited, TechSpace, Shoreditch South, Ground Floor, Scruton Street, EC2A 4RQ, United Kingdom.</span>
+                <div class="footer__links">
+                    <span onclick="alert('Services Agreement (demo)')">Services Agreement</span>
+                    <span onclick="alert('Manage cookies (demo)')">Manage cookies</span>
+                    <span onclick="alert('Privacy Policy (demo)')">Privacy Policy</span>
+                    <span onclick="alert('Cookies Policy (demo)')">Cookies Policy</span>
+                    <span onclick="alert('Security (demo)')">Security</span>
+                    <span onclick="alert('Website Terms (demo)')">Website Terms</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.querySelectorAll('.navbar__link, .btn, .footer__list li, .footer__links span, .testimonial-card__link, .dev-section__link, .dev-section__secondary-link a, .api-card__managed-link a, .pill-link').forEach(el => {
+            if (el.tagName === 'A' || el.tagName === 'BUTTON' || !el.hasAttribute('onclick')) {
+                el.addEventListener('click', (e) => {
+                    if (!el.hasAttribute('onclick')) {
+                        e.preventDefault();
+                        alert(`Navigation: ${el.textContent.trim()} (demo)`);
+                    }
+                });
+            }
+        });
+        document.querySelector('.navbar__logo').addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Duffel home (demo)');
+        });
+    </script>
+</body>
+</html>
